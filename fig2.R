@@ -80,8 +80,8 @@ for (index1 in index_list) {
       color = "black"
     ) +
     labs(x = "", y = paste0(index1, " index in Species level")) +
-    scale_color_d3(a = 0.55) +
-    scale_fill_d3(a = 0.55) +
+    scale_color_aaas(a = 0.55) +
+    scale_fill_aaas(a = 0.55) +
     theme_bw() +
     theme(
       axis.title = element_text(size = 20, face = "bold", colour = "black"),
@@ -170,9 +170,9 @@ p0 <- ggplot(points1, aes(x = V1, y = V2, color = Group)) +
         legend.text = element_text(family = "sans", size = 9,
                                    colour = "black"),
         legend.position = "left") +
-  stat_ellipse(level = 0.95) +
-  scale_color_d3(a = 0.55) +
-  scale_fill_d3(a = 0.55)
+  stat_ellipse(level = 0.10) +
+  scale_color_aaas(a = 0.55) +
+  scale_fill_aaas(a = 0.55)
 
 p1 <- p0 + ggtext::geom_richtext(
   aes(vjust = 1.1, hjust = 1.05,

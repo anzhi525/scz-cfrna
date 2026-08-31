@@ -340,7 +340,7 @@ p0 <- ggplot(points1, aes(x = V1, y = V2, color = Group)) +
         legend.text = element_text(family = "sans", size = 9,
                                    colour = "black"),
         legend.position = "left") +
-  stat_ellipse(level = 0.95) +
+  stat_ellipse(level = 0.10) +
   scale_color_d3(a = 0.55) +
   scale_fill_d3(a = 0.55)
 
